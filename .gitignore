@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+analysis/config.toml
+# restricted inputs and large outputs (not redistributed)
+*.pcp
+*.tmp
+*.hmd
+*.slr
+*.wnd
+RawData/RawData(claude整理)/官方數據/
+RawData/RawData(claude整理)/results/07_全河段逐日流量_295河段/
+*.npz.large

@@ -1,0 +1,40 @@
+# RGNS 分析設定檔
+# 複製成 config.toml 後修改路徑。路徑可用絕對路徑，或相對於 analysis/ 的相對路徑。
+
+[paths]
+# 學生提供的基準版 TxtInOut（只讀，不會被修改）
+txtinout = "/Users/mac/RGNS_runs/base_TxtInOut_fix"
+# SWAT+ 執行檔（Mac 由 env/setup_mac.sh 編譯；PC 放學生用的官方 .exe）
+swat_exe = "~/RGNS_tools/bin/swatplus-61.0.2"   # 放本機；Google 雲端硬碟裡的執行檔可能無法執行。PC 改成官方 .exe 路徑
+# 每次模擬的暫存資料夾。請放在「本機」硬碟，不要放在 Google 雲端硬碟，
+# 否則每次模擬產生的大量檔案會持續同步。
+run_root = "~/RGNS_runs"
+# 學生提供的基準輸出（用來比對重現結果）
+baseline_channel_day = "~/RGNS_runs/baseline_output/channel_sd_day.txt"   # 解壓 model/04_*/channel_sd_day_9站基準.zip
+# 學生的 511 組結果
+combo_metrics_csv = "../RawData/RawData(claude整理)/results/02_全部組合_三層指標_最近站.csv"
+# 分析結果輸出
+results = "results/xiangyang_fix"
+
+[model]
+# 流量比較點（台東大橋）在 channel_sd_day.txt 的 name 欄
+outlet = "cha001"
+# 模擬期間（排除暖機期後）
+start = "2017-01-01"
+end = "2023-07-01"   # 學生實驗輸出期間；2015–2016 為暖機
+
+[stations]
+# 9 個雨量站：雨量檔名 → 中文站名（依學生 README，順序同 mask 位元 0–8）
+"dianguang.pcp" = "電光"
+"liji.pcp" = "利吉國小"
+"luming.pcp" = "鹿鳴橋"
+"shangli.pcp" = "上里"
+"taitung.pcp" = "台東"
+"wuling.pcp" = "武陵"
+"wulu.pcp" = "霧鹿"
+"xiangyang.pcp" = "向陽"
+"xinwu.pcp" = "新武"
+
+[highland]
+# 高山站（用於 ANOVA 分組）
+stations = ["向陽", "霧鹿"]

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Beyond Rain Gauge Density: Mountain Gauge Configuration and Small Hydropower Planning in the Beinan River Basin, Taiwan — code and data"
+authors:
+  - family-names: Chung
+    given-names: Yu-Feng
+    affiliation: "Department of Green Energy and Information Technology, National Taitung University, Taiwan"
+license: MIT
+repository-code: "https://github.com/YuFeng-Chung/beinan-gauge-configuration-shp"
+date-released: 2026-11-29

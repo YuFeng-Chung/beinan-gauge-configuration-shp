@@ -1,0 +1,8 @@
+﻿mask,保留站數k,保留站（英文代號）,SWAT+執行成功,執行秒數,流域年平均雨量_mm,年平均產水量_mm（地表＋側向，不含地下水）,年平均蒸發散_mm,輸出天數
+63,6,dianguang+liji+luming+shangli+taitung+wuling,True,30.6,2305.888,735.986,797.306,2373
+127,7,dianguang+liji+luming+shangli+taitung+wuling+wulu,True,30.4,2122.349,639.999,785.171,2373
+255,8,dianguang+liji+luming+shangli+taitung+wuling+wulu+xiangyang,True,31.1,2143.374,625.81,792.317,2373
+319,7,dianguang+liji+luming+shangli+taitung+wuling+xinwu,True,30.2,2122.646,650.557,775.717,2373
+383,8,dianguang+liji+luming+shangli+taitung+wuling+wulu+xinwu,True,31.1,2049.501,610.121,773.1,2373
+447,8,dianguang+liji+luming+shangli+taitung+wuling+xiangyang+xinwu,True,31.0,2135.602,624.171,784.58,2373
+511,9,dianguang+liji+luming+shangli+taitung+wuling+wulu+xiangyang+xinwu,True,30.3,2078.292,601.496,780.166,2373
