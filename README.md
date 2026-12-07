@@ -1,5 +1,7 @@
 # Beyond Rain Gauge Density: How Missing Mountain Gauges Propagate into Small Hydropower Energy Estimates and Site Ranking in the Beinan River Basin, Taiwan
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917649.svg)](https://doi.org/10.5281/zenodo.24917649)
+
 Code, model configuration and derived results supporting the manuscript of the same title (submitted to *Water*, MDPI).
 
 The study runs SWAT+ (rev 61.0.2) for **all 511 non-empty subsets of nine rain gauges** of the Water Resources Agency (WRA) in the Beinan River basin upstream of Taitung Bridge (1,574 km²), under four rainfall allocation methods (nearest gauge, IDW, ordinary kriging, climatologically aided interpolation, CAI; 2,044 simulations). Each simulation replaces only the rainfall input. Errors are traced from areal rainfall to outlet flow and low flows, and then to run-of-river small hydropower under three scenarios:
@@ -84,4 +86,4 @@ Code: MIT (see `LICENSE`). Data and derived results: CC BY 4.0 (see `LICENSE-dat
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article once published.
+See `CITATION.cff`. Archived release v1.0.0: https://doi.org/10.5281/zenodo.24917649. Please cite the article once published.
