@@ -1,4 +1,4 @@
-# Beyond Rain Gauge Density: Mountain Gauge Configuration and Small Hydropower Planning in the Beinan River Basin, Taiwan
+# Beyond Rain Gauge Density: How Missing Mountain Gauges Propagate into Small Hydropower Energy Estimates and Site Ranking in the Beinan River Basin, Taiwan
 
 Code, model configuration and derived results supporting the manuscript of the same title (submitted to *Water*, MDPI).
 
@@ -25,11 +25,13 @@ analysis/                       analysis code and derived results
   qc/  data_fix/                rain-gauge quality control and corrected-data sensitivity (Tables S2-S3)
   e10_tread/                    wetter TReAD baseline for the Shangli area (E10)
   plaps/                        SWAT+ PLAPS paired experiment (E17, Table S11)
+  scale/                        uniform rainfall scaling to the observed flow volume (E18, Table 10)
   soil_rebuild/                 independent soil re-transcription and paired runs (Table S9)
   results/E9_E13_20261120/      upstream gauges (E9), operating rules (E11), head check (E12), Xinwu pairs (E13)
   v46_audit/                    Editor slope check, evapotranspiration regression, site-elevation analysis
   extra/                        design-flow sensitivity and supplementary statistics
   report/v5_figs/               scripts that draw the manuscript figures (zh/en via RGNS_LANG)
+  report/make_figs_student_report.py   baseline diagnostic figures (Fig. S3)
   env/                          environment setup (requirements.txt, setup scripts)
 RawData/RawData(claude整理)/     model configuration and simulation results (shareable subset)
   gis/                          20 m DEM, subbasins, reaches, LSUs (TWD97/TM2, EPSG:3826), reach attributes
@@ -40,7 +42,7 @@ RawData/RawData(claude整理)/     model configuration and simulation results (s
 RawData/E15E16_率定測試_20261122/  calibration sensitivity (E15, E16) results
 ```
 
-File and folder names are partly in Chinese (Traditional). `docs/EXPERIMENTS.md` maps every experiment (E0–E17), table and figure to its script and output.
+File and folder names are partly in Chinese (Traditional). `docs/EXPERIMENTS.md` maps every experiment (E0–E18), table and figure to its script and output.
 
 ## Data that are not redistributed
 

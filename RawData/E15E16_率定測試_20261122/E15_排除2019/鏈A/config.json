@@ -1,0 +1,61 @@
+{
+ "tag": "E15_no2019_A",
+ "seed": 1,
+ "reps": 500,
+ "drop2019": true,
+ "start": "default",
+ "eps": 0.9413610837438425,
+ "n_days": 1015,
+ "params": [
+  [
+   "cn2",
+   "pctchg",
+   -20.0,
+   20.0,
+   0.0
+  ],
+  [
+   "esco",
+   "absval",
+   0.01,
+   1.0,
+   0.95
+  ],
+  [
+   "awc",
+   "pctchg",
+   -50.0,
+   50.0,
+   0.0
+  ],
+  [
+   "alpha",
+   "absval",
+   0.001,
+   1.0,
+   0.05
+  ],
+  [
+   "flo_min",
+   "absval",
+   0.0,
+   10.0,
+   3.0
+  ],
+  [
+   "revap_co",
+   "absval",
+   0.02,
+   0.2,
+   0.02
+  ],
+  [
+   "surlag",
+   "absval",
+   0.05,
+   24.0,
+   4.0
+  ]
+ ],
+ "weather_sta": null
+}

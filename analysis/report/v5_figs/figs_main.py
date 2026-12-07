@@ -151,7 +151,7 @@ def boxg(a, data, ylab):
 
 def fig08():
     d = u383
-    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.7))
+    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.7 if ZH else 3.15))
     boxg(ax[0], {g: d.loc[d['高山站分組'] == g, '規劃電廠_共同場址排名rho'] for g in GROUPS}, T('共同場址排名 Spearman ρ', 'Spearman ρ, common sites'))
     panel(ax[0], T('(a) 排名一致性', '(a) Ranking agreement'))
     cats = list(range(6, 11)); cm = plt.cm.Greys(np.linspace(0.85, 0.2, len(cats)))
@@ -167,6 +167,10 @@ def fig08():
     boxg(ax[2], {g: d.loc[d['高山站分組'] == g, '規劃電廠_場址數'] for g in GROUPS}, T('候選場址數', 'Number of candidate sites'))
     ax[2].axhline(79, color=INK, lw=0.7, ls='--'); ax[2].text(4.45, 79.4, T('基準 79', 'Ref. 79'), fontsize=6.5, ha='right', va='bottom')
     panel(ax[2], T('(c) 篩出場址數', '(c) Sites selected'))
+    if not ZH:
+        for a in ax:
+            a.set_xticks(a.get_xticks(), [glab(g) for g in GROUPS],
+                         rotation=40, ha='right', rotation_mode='anchor')
     fig.tight_layout(); save(fig, 'Fig08_siting')
     print(d.groupby('高山站分組')[['規劃電廠_共同場址排名rho', '規劃電廠_前10重疊', '規劃電廠_場址數', '規劃電廠_召回率', '規劃電廠_精確率']].median())
 

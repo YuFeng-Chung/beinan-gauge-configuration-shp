@@ -18,6 +18,7 @@ Paths are relative to the repository root. `RD` = `RawData/RawData(claude整理)
 | E13 | Xinwu paired comparison (255 pairs) | `analysis/results/E9_E13_20261120/` | `E13_*.csv` (Table S4, Fig. 6) |
 | QC | Rain-gauge QC and corrected data | `analysis/qc/qc_9gauges.py`, `analysis/qc/sensitivity/`, `analysis/data_fix/` | Tables S2–S3 |
 | Soil | Independent soil rebuild and paired runs | `analysis/soil_rebuild/` | Table S9 |
+| E18 | Uniform rainfall scaling (nine-gauge rainfall × 1.55 so that the m511 outlet flow matches observations; 71 + m511; c = 1.30 as intermediate) | `analysis/scale/run_scale.py`, `analysis/scale/e18_extra.py` | `analysis/scale/out_c155/`, `out_c130/`, `out_calib/`, `E18_流量層/` (Table 10, note d) |
 | E15, E16 | Calibration sensitivity (DDS, SPOTPY) | `RawData/E15E16_率定測試_20261122/程式/` | `RawData/E15E16_率定測試_20261122/E15_*`, `E16/` (Table S10) |
 | Validation | 16 CWA gauges | `analysis/validation/indep_gauges.py`, `indep_validation.py`, `indep_C_test.py` | `analysis/validation/V*.csv`, `out/` (Fig. 11, Table S8) |
 
@@ -38,10 +39,10 @@ Scripts in `analysis/report/v5_figs/` (set `RGNS_LANG=en` for English labels). F
 | Figure | Function / script → output name |
 |---|---|
 | Fig. 1 | `fig01_study_area.py` → Fig01_study_area |
-| Fig. 2 | `fig02_framework_v8.py` |
+| Fig. 2 | `fig02_framework_v9.py` |
 | Fig. 3 | `figs_main.fig03` → Fig03_baseline |
 | Figs. 4–5 | `figs_main.fig04`, `fig05` (final layout in `fig04_05_v7.py`) |
-| Fig. 6 | `figs_main.fig09` → Fig09_xinwu |
+| Fig. 6 | `figs_1205_update.fig06_xinwu` → Fig06_xinwu_v2 |
 | Fig. 7 | `figs_main.fig06` → Fig06_propagation |
 | Fig. 8 | `figs_main.fig07` → Fig07_yearly |
 | Fig. 9 | `figs_main.fig08` → Fig08_siting |
@@ -49,4 +50,6 @@ Scripts in `analysis/report/v5_figs/` (set `RGNS_LANG=en` for English labels). F
 | Figs. S1, S4, S5, S7, S8, S10, S12 | `figs_supp.py`: `s_wb`, `s_e9`, `s_s1threshold`, `s_borrow`, `s_m382`, `s_design`, `s_head` |
 | Figs. S2, S9 | `figs_supp_s5_s18.py` |
 | Fig. S11 | `figS_site_elev_s2.py` and S1 panels from `analysis/v46_audit/s2/` |
+| Fig. S3 | `analysis/report/make_figs_student_report.py` (PLAPS block) → 圖19_PLAPS對照 |
+| Fig. S6 | `figs_1205_update.fig_s06_elev_diff` → FigS06_elev_diff |
 | Fig. S13 | `figS19_rain_elev.py` |
